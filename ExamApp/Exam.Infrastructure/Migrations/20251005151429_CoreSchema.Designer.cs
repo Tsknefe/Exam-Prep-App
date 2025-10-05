@@ -12,8 +12,8 @@ using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
 namespace Exam.Infrastructure.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20250929115327_AddExamAttemptAndAnswers")]
-    partial class AddExamAttemptAndAnswers
+    [Migration("20251005151429_CoreSchema")]
+    partial class CoreSchema
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -44,11 +44,12 @@ namespace Exam.Infrastructure.Migrations
 
                     b.HasKey("Id");
 
-                    b.HasIndex("AttemptId");
-
                     b.HasIndex("ChoiceId");
 
                     b.HasIndex("QuestionId");
+
+                    b.HasIndex("AttemptId", "QuestionId")
+                        .IsUnique();
 
                     b.ToTable("Answers");
                 });
@@ -74,7 +75,9 @@ namespace Exam.Infrastructure.Migrations
 
                     b.HasKey("Id");
 
-                    b.HasIndex("QuestionId");
+                    b.HasIndex("QuestionId", "IsCorrect")
+                        .IsUnique()
+                        .HasFilter("\"IsCorrect\" = TRUE");
 
                     b.ToTable("Choices");
                 });
@@ -170,7 +173,7 @@ namespace Exam.Infrastructure.Migrations
                     b.ToTable("Questions");
                 });
 
-            modelBuilder.Entity("Exam.Infrastructure.Entities.User", b =>
+            modelBuilder.Entity("Exam.Domain.UserEntity", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -193,74 +196,114 @@ namespace Exam.Infrastructure.Migrations
 
                     b.HasKey("Id");
 
+                    b.HasIndex("Username")
+                        .IsUnique();
+
                     b.ToTable("Users");
                 });
 
             modelBuilder.Entity("Exam.Domain.AnswerEntity", b =>
                 {
-                    b.HasOne("Exam.Domain.ExamAttemptEntity", null)
-                        .WithMany()
+                    b.HasOne("Exam.Domain.ExamAttemptEntity", "Attempt")
+                        .WithMany("Answers")
                         .HasForeignKey("AttemptId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("Exam.Domain.ChoiceEntity", null)
+                    b.HasOne("Exam.Domain.ChoiceEntity", "Choice")
                         .WithMany()
                         .HasForeignKey("ChoiceId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
-                    b.HasOne("Exam.Domain.QuestionEntity", null)
-                        .WithMany()
+                    b.HasOne("Exam.Domain.QuestionEntity", "Question")
+                        .WithMany("Answers")
                         .HasForeignKey("QuestionId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
+
+                    b.Navigation("Attempt");
+
+                    b.Navigation("Choice");
+
+                    b.Navigation("Question");
                 });
 
             modelBuilder.Entity("Exam.Domain.ChoiceEntity", b =>
                 {
-                    b.HasOne("Exam.Domain.QuestionEntity", null)
-                        .WithMany()
+                    b.HasOne("Exam.Domain.QuestionEntity", "Question")
+                        .WithMany("Choices")
                         .HasForeignKey("QuestionId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
+
+                    b.Navigation("Question");
                 });
 
             modelBuilder.Entity("Exam.Domain.ExamAttemptEntity", b =>
                 {
-                    b.HasOne("Exam.Domain.ExamEntity", null)
-                        .WithMany()
+                    b.HasOne("Exam.Domain.ExamEntity", "Exam")
+                        .WithMany("Attempts")
                         .HasForeignKey("ExamId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("Exam.Infrastructure.Entities.User", null)
-                        .WithMany()
+                    b.HasOne("Exam.Domain.UserEntity", "User")
+                        .WithMany("Attempts")
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
+
+                    b.Navigation("Exam");
+
+                    b.Navigation("User");
                 });
 
             modelBuilder.Entity("Exam.Domain.ExamEntity", b =>
                 {
-                    b.HasOne("Exam.Infrastructure.Entities.User", null)
+                    b.HasOne("Exam.Domain.UserEntity", "OwnerUser")
                         .WithMany("Exams")
                         .HasForeignKey("OwnerUserId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
+
+                    b.Navigation("OwnerUser");
                 });
 
             modelBuilder.Entity("Exam.Domain.QuestionEntity", b =>
                 {
-                    b.HasOne("Exam.Domain.ExamEntity", null)
-                        .WithMany()
+                    b.HasOne("Exam.Domain.ExamEntity", "Exam")
+                        .WithMany("Questions")
                         .HasForeignKey("ExamId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
+
+                    b.Navigation("Exam");
                 });
 
-            modelBuilder.Entity("Exam.Infrastructure.Entities.User", b =>
+            modelBuilder.Entity("Exam.Domain.ExamAttemptEntity", b =>
                 {
+                    b.Navigation("Answers");
+                });
+
+            modelBuilder.Entity("Exam.Domain.ExamEntity", b =>
+                {
+                    b.Navigation("Attempts");
+
+                    b.Navigation("Questions");
+                });
+
+            modelBuilder.Entity("Exam.Domain.QuestionEntity", b =>
+                {
+                    b.Navigation("Answers");
+
+                    b.Navigation("Choices");
+                });
+
+            modelBuilder.Entity("Exam.Domain.UserEntity", b =>
+                {
+                    b.Navigation("Attempts");
+
                     b.Navigation("Exams");
                 });
 #pragma warning restore 612, 618

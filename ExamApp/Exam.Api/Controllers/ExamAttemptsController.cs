@@ -125,4 +125,83 @@ public class ExamAttemptsController(AppDbContext db) : ControllerBase
 
         return Ok(new { attempt, answers });
     }
+    [HttpGet("~/api/Exams/{examId:int}/attempts")]
+    public async Task<IActionResult> ListForExam(int examId, int page = 1, int pageSize = 20)
+    {
+        page = Math.Max(page, 1);
+        pageSize = Math.Clamp(pageSize, 1, 100);
+
+        var query = db.Attempts
+            .Where(a => a.ExamId == examId)
+            .OrderByDescending(a => a.StartedAt)
+            .Select(a => new {
+                a.Id,
+                a.UserId,
+                Username = db.Users.Where(u => u.Id == a.UserId).Select(u => u.Username).FirstOrDefault(),
+                a.TotalQuestions,
+                a.CorrectCount,
+                a.WrongCount,
+                a.Score,
+                a.StartedAt,
+                a.FinishedAt
+            });
+
+        var total = await query.CountAsync();
+        var items = await query.Skip((page - 1) * pageSize).Take(pageSize).ToListAsync();
+
+        return Ok(new { total, page, pageSize, items });
+    }
+
+    [HttpGet("~/api/Exams/{examId:int}/leaderboard")]
+    public async Task<IActionResult> Leaderboard(int examId, int top = 10)
+    {
+        top = Math.Clamp(top, 1, 100);
+
+        var items = await db.Attempts
+            .Where(a => a.ExamId == examId && a.FinishedAt != null)
+            .OrderByDescending(a => a.Score)
+            .ThenBy(a => a.FinishedAt)
+            .Take(top)
+            .Select(a => new {
+                a.Id,
+                a.UserId,
+                Username = db.Users.Where(u => u.Id == a.UserId).Select(u => u.Username).FirstOrDefault(),
+                a.Score,
+                a.CorrectCount,
+                a.TotalQuestions,
+                a.FinishedAt
+            })
+            .ToListAsync();
+
+        return Ok(items);
+    }
+    [HttpGet("~/api/Users/{userId:int}/attempts")]
+    public async Task<IActionResult> ListForUser(int userId, int? examId = null, int page = 1, int pageSize = 20)
+    {
+        page = Math.Max(page, 1);
+        pageSize = Math.Clamp(pageSize, 1, 100);
+
+        var q = db.Attempts.Where(a => a.UserId == userId);
+        if (examId is not null) q = q.Where(a => a.ExamId == examId);
+
+        var query = q.OrderByDescending(a => a.StartedAt)
+            .Select(a => new {
+                a.Id,
+                a.ExamId,
+                ExamTitle = db.Exams.Where(e => e.Id == a.ExamId).Select(e => e.Title).FirstOrDefault(),
+                a.TotalQuestions,
+                a.CorrectCount,
+                a.WrongCount,
+                a.Score,
+                a.StartedAt,
+                a.FinishedAt
+            });
+
+        var total = await query.CountAsync();
+        var items = await query.Skip((page - 1) * pageSize).Take(pageSize).ToListAsync();
+
+        return Ok(new { total, page, pageSize, items });
+    }
+
 }
+

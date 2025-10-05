@@ -28,4 +28,19 @@ public class ChoicesController(AppDbContext db) : ControllerBase
         await db.SaveChangesAsync();
         return Ok(choice);
     }
+
+    [HttpGet("Questions/{questionId:int}/choices")]
+    public async Task<IActionResult> ListChoices(int questionId)
+    {
+        if (await db.Questions.FindAsync(questionId) is null)
+            return NotFound("Geçersiz questionId.");
+
+        var list = await db.Choices
+            .Where(c => c.QuestionId == questionId)
+            .Select(c => new { c.Id, c.Text, c.IsCorrect })
+            .ToListAsync();
+
+        return Ok(list);
+    }
 }
+

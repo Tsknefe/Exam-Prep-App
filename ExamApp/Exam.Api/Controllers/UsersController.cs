@@ -1,6 +1,6 @@
 ﻿using Exam.Infrastructure;
-using Exam.Infrastructure.Entities;
 using Microsoft.AspNetCore.Mvc;
+using Exam.Domain;
 using Microsoft.EntityFrameworkCore;
 
 namespace Exam.Api.Controllers;
@@ -21,7 +21,7 @@ public class UsersController(AppDbContext db) : ControllerBase
         var exists = await db.Users.AnyAsync(u => u.Email == req.Email);
         if (exists) return Conflict("Bu email zaten kayıtlı.");
 
-        var user = new User
+        var user = new UserEntity
         {
             Username = req.Username.Trim(),
             Email = req.Email.Trim(),

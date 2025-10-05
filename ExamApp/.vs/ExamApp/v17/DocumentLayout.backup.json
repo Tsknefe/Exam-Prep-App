@@ -1,0 +1,381 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.api\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|solutionrelative:exam.api\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|solutionrelative:exam.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|solutionrelative:exam.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.api\\controllers\\examattemptscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|solutionrelative:exam.api\\controllers\\examattemptscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.api\\controllers\\choicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|solutionrelative:exam.api\\controllers\\choicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.api\\controllers\\questionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|solutionrelative:exam.api\\controllers\\questionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|solutionrelative:exam.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.api\\controllers\\examscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|solutionrelative:exam.api\\controllers\\examscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{703216D7-E9BB-4F2B-9BFB-84DAFC3A262C}|Exam.Infrastructure\\Exam.Infrastructure.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{703216D7-E9BB-4F2B-9BFB-84DAFC3A262C}|Exam.Infrastructure\\Exam.Infrastructure.csproj|solutionrelative:exam.infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA0A5EB6-0BD1-4D10-82A7-5FDF86CE2F09}|Exam.Domain\\Exam.Domain.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.domain\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA0A5EB6-0BD1-4D10-82A7-5FDF86CE2F09}|Exam.Domain\\Exam.Domain.csproj|solutionrelative:exam.domain\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA0A5EB6-0BD1-4D10-82A7-5FDF86CE2F09}|Exam.Domain\\Exam.Domain.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.domain\\questionentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA0A5EB6-0BD1-4D10-82A7-5FDF86CE2F09}|Exam.Domain\\Exam.Domain.csproj|solutionrelative:exam.domain\\questionentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|solutionrelative:exam.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.api\\exam.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C898AEA4-964D-4C47-8743-7177744DA8E0}|Exam.Api\\Exam.Api.csproj|solutionrelative:exam.api\\exam.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA0A5EB6-0BD1-4D10-82A7-5FDF86CE2F09}|Exam.Domain\\Exam.Domain.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.domain\\examattemptentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA0A5EB6-0BD1-4D10-82A7-5FDF86CE2F09}|Exam.Domain\\Exam.Domain.csproj|solutionrelative:exam.domain\\examattemptentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA0A5EB6-0BD1-4D10-82A7-5FDF86CE2F09}|Exam.Domain\\Exam.Domain.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.domain\\examentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA0A5EB6-0BD1-4D10-82A7-5FDF86CE2F09}|Exam.Domain\\Exam.Domain.csproj|solutionrelative:exam.domain\\examentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA0A5EB6-0BD1-4D10-82A7-5FDF86CE2F09}|Exam.Domain\\Exam.Domain.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.domain\\answerentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA0A5EB6-0BD1-4D10-82A7-5FDF86CE2F09}|Exam.Domain\\Exam.Domain.csproj|solutionrelative:exam.domain\\answerentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA0A5EB6-0BD1-4D10-82A7-5FDF86CE2F09}|Exam.Domain\\Exam.Domain.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.domain\\choiceentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA0A5EB6-0BD1-4D10-82A7-5FDF86CE2F09}|Exam.Domain\\Exam.Domain.csproj|solutionrelative:exam.domain\\choiceentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{703216D7-E9BB-4F2B-9BFB-84DAFC3A262C}|Exam.Infrastructure\\Exam.Infrastructure.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{703216D7-E9BB-4F2B-9BFB-84DAFC3A262C}|Exam.Infrastructure\\Exam.Infrastructure.csproj|solutionrelative:exam.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA0A5EB6-0BD1-4D10-82A7-5FDF86CE2F09}|Exam.Domain\\Exam.Domain.csproj|c:\\users\\tr\\projects\\exam-prep-app\\examapp\\exam.domain\\exam.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DA0A5EB6-0BD1-4D10-82A7-5FDF86CE2F09}|Exam.Domain\\Exam.Domain.csproj|solutionrelative:exam.domain\\exam.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 24,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Exam.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\appsettings.Development.json",
+              "RelativeToolTip": "Exam.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-05T16:32:32.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Exam.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\appsettings.json",
+              "RelativeToolTip": "Exam.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-05T16:32:29.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QuestionsController.cs",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\Controllers\\QuestionsController.cs",
+              "RelativeDocumentMoniker": "Exam.Api\\Controllers\\QuestionsController.cs",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\Controllers\\QuestionsController.cs",
+              "RelativeToolTip": "Exam.Api\\Controllers\\QuestionsController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T14:38:27.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ExamsController.cs",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\Controllers\\ExamsController.cs",
+              "RelativeDocumentMoniker": "Exam.Api\\Controllers\\ExamsController.cs",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\Controllers\\ExamsController.cs",
+              "RelativeToolTip": "Exam.Api\\Controllers\\ExamsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T10:54:25.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChoicesController.cs",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\Controllers\\ChoicesController.cs",
+              "RelativeDocumentMoniker": "Exam.Api\\Controllers\\ChoicesController.cs",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\Controllers\\ChoicesController.cs",
+              "RelativeToolTip": "Exam.Api\\Controllers\\ChoicesController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAiwCsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T14:36:44.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Exam.Api\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Exam.Api\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T13:36:26.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExamAttemptsController.cs",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\Controllers\\ExamAttemptsController.cs",
+              "RelativeDocumentMoniker": "Exam.Api\\Controllers\\ExamAttemptsController.cs",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\Controllers\\ExamAttemptsController.cs",
+              "RelativeToolTip": "Exam.Api\\Controllers\\ExamAttemptsController.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAAwMwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T13:35:57.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Exam.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\Program.cs",
+              "RelativeToolTip": "Exam.Api\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAmwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T12:23:58.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AnswerEntity.cs",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Domain\\AnswerEntity.cs",
+              "RelativeDocumentMoniker": "Exam.Domain\\AnswerEntity.cs",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Domain\\AnswerEntity.cs",
+              "RelativeToolTip": "Exam.Domain\\AnswerEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T12:06:54.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ExamAttemptEntity.cs",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Domain\\ExamAttemptEntity.cs",
+              "RelativeDocumentMoniker": "Exam.Domain\\ExamAttemptEntity.cs",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Domain\\ExamAttemptEntity.cs",
+              "RelativeToolTip": "Exam.Domain\\ExamAttemptEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T12:06:43.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ChoiceEntity.cs",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Domain\\ChoiceEntity.cs",
+              "RelativeDocumentMoniker": "Exam.Domain\\ChoiceEntity.cs",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Domain\\ChoiceEntity.cs",
+              "RelativeToolTip": "Exam.Domain\\ChoiceEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T12:06:34.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QuestionEntity.cs",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Domain\\QuestionEntity.cs",
+              "RelativeDocumentMoniker": "Exam.Domain\\QuestionEntity.cs",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Domain\\QuestionEntity.cs",
+              "RelativeToolTip": "Exam.Domain\\QuestionEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T12:06:21.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "Exam.Infrastructure\\Class1.cs",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "Exam.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T12:01:44.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Infrastructure\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Exam.Infrastructure\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Infrastructure\\AppDbContext.cs",
+              "RelativeToolTip": "Exam.Infrastructure\\AppDbContext.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAIwHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T11:40:07.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ExamEntity.cs",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Domain\\ExamEntity.cs",
+              "RelativeDocumentMoniker": "Exam.Domain\\ExamEntity.cs",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Domain\\ExamEntity.cs",
+              "RelativeToolTip": "Exam.Domain\\ExamEntity.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T11:36:37.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserEntity.cs",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Domain\\UserEntity.cs",
+              "RelativeDocumentMoniker": "Exam.Domain\\UserEntity.cs",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Domain\\UserEntity.cs",
+              "RelativeToolTip": "Exam.Domain\\UserEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T11:05:00.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Exam.Domain",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Domain\\Exam.Domain.csproj",
+              "RelativeDocumentMoniker": "Exam.Domain\\Exam.Domain.csproj",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Domain\\Exam.Domain.csproj",
+              "RelativeToolTip": "Exam.Domain\\Exam.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-05T11:04:33.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\.gitignore",
+              "RelativeDocumentMoniker": "Exam.Api\\.gitignore",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\.gitignore",
+              "RelativeToolTip": "Exam.Api\\.gitignore",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAG/SURBVDhPrZRNTgIxFMerDIaEhHgU97JxwUKGGaNeQJdyCY0XUBDWGhg4AB\u002BuvQk7OQCRFTP1fXWmMxUMCT94ee177eu/LVQdFK31kTSJ0WgEIa0SMJ2A6QTHcF9iicQqlYpa/6zv2\u002B2HD5nuEkWR/l4udRzHZBtjGzFor1YrPR6P9WKx0MNhpN96vTuZThyLJ1AJLK/iJFFxjBanBsXIozqkWq2qev1c1Wq19063e0ZBwBNP4JaQ6WRC/i8ajQb5wWBAvnxyghpOqQPkC8L5IEEQKjgxaqOTFsCd65tb6nmlkur1\u002BxwXCgX58KfT7QptwvCK52wrSLcJvtUKOABkQ6HFXwbGsmMRBkchzpjNphLZDSrEn5G1qnsp\u002BPEtheloXouRnXDTTjhb5tXmeyg0IgzuliHp\u002By0OANbiOCDXp1IYo3mMUxBT8/mMA/8QhGH6ZzC4Zwi5ZqoQB9M3h62I/\u002B/SAQpniBmtPvdQyGeYUdgyX8pl05eIBSxmTzQYEYbc42AuJQWLGJNQEcrJG4A4BTHneSW2sqfKOyybkxXMPbAvrx3IsyLzkPJFmUcWYtDntjG6lIvnp8cvKXNIlPoFvstpJRlQPIAAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-09-29T12:36:51.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Exam.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\Exam.Api.csproj",
+              "RelativeDocumentMoniker": "Exam.Api\\Exam.Api.csproj",
+              "ToolTip": "C:\\Users\\TR\\Projects\\Exam-Prep-App\\ExamApp\\Exam.Api\\Exam.Api.csproj",
+              "RelativeToolTip": "Exam.Api\\Exam.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-29T12:36:47.822Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

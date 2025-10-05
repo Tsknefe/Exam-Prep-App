@@ -28,3 +28,9 @@ docker-volumes/
 
 # (Kod olan dosyalar takipte kalsın)
 # deploy/docker-compose.yml  <-- BUNU İZLEMEYE DEVAM (silme)
+# VS ve build çıktıları (tüm alt klasörlerde geçerli)
+**/.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
