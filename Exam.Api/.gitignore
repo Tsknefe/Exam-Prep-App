@@ -1,0 +1,36 @@
+﻿# IDE/OS
+.vs/
+.vscode/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+
+# .NET
+bin/
+obj/
+
+# Node/Frontend
+node_modules/
+.next/
+dist/
+*.log
+
+# Env/Secrets
+.env
+*.env
+appsettings.*.Local.json
+secrets.json
+
+# DB / Docker çalışma verileri
+deploy/data/
+docker-volumes/
+
+# (Kod olan dosyalar takipte kalsın)
+# deploy/docker-compose.yml  <-- BUNU İZLEMEYE DEVAM (silme)
+# VS ve build çıktıları (tüm alt klasörlerde geçerli)
+**/.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
