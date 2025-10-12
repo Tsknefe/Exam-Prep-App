@@ -20,4 +20,4 @@ dotnet ef database update \
 # 4) API’yi çalıştır
 cd .\Exam.Api
 dotnet run
-# Swagger: http://localhost:5130/swagger
+# Swagger: http://localhost:7264/swagger
